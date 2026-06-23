@@ -111,6 +111,12 @@ input[type="number"] {
   line-height: 110%;
   
   background: url('./assets/arrow-down.svg') no-repeat right 1rem top 50%;
+  outline: none;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.produto-input:focus {
+  box-shadow: 0 0 8px rgba(24, 117, 232, 0.4);
 }
 
 .dropdown {
@@ -145,6 +151,12 @@ input[type="number"] {
   font-style: italic;
   font-weight: 400;
   line-height: 110%;
+  outline: none;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.quantidade-input:focus {
+  box-shadow: 0 0 8px rgba(24, 117, 232, 0.4);
 }
 
 .botoes-wrapper {
@@ -164,6 +176,7 @@ input[type="number"] {
   gap: 0.625rem;
   border-radius: 1rem;
   cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .botao-adicionar {
@@ -176,6 +189,15 @@ input[type="number"] {
   line-height: normal;
 }
 
+.botao-adicionar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 25px 0px rgba(24, 117, 232, 0.65);
+}
+
+.botao-adicionar:active {
+  transform: translateY(1px) scale(0.98);
+}
+
 .botao-limpar {
   border-radius: 1rem;
   background: var(--Void, #01080E);
@@ -185,6 +207,15 @@ input[type="number"] {
   font-size: 1.5rem;
   font-weight: 700;
   line-height: normal;
+}
+
+.botao-limpar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 25px 0px rgba(1, 8, 14, 0.65);
+}
+
+.botao-limpar:active {
+  transform: translateY(1px) scale(0.98);
 }
 
 .carrinho {
